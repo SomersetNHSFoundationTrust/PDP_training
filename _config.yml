@@ -1,0 +1,25 @@
+title: PDP Training Document
+author: Data Services
+logo: images/logo.png
+
+execute:
+  execute_notebooks: off
+
+latex:
+  latex_documents:
+    targetname: book.tex
+
+bibtex_bibfiles:
+  - references.bib
+
+repository:
+  url: https://github.com/executablebooks/jupyter-book
+
+html:
+  use_repository_button: true
+  extra_footer: '<div><span>&copy; Somerset NHS Foundation Trust 2026</span></div>'
+
+sphinx:
+  config:
+    html_show_copyright: false
+    html_extra_path: [ '_static' ]
