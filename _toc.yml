@@ -3,7 +3,9 @@
 
 format: jb-book
 root: notebooks/intro
-chapters:
-- file: notebooks/markdown
-- file: notebooks/notebooks
-- file: notebooks/markdown-notebooks
+parts:
+  - caption: SQL
+    chapters:
+    - file: notebooks/SQL/Introduction_to_SQL_DA_TSQL-1_to_9
+    - file: notebooks/SQL/Intermediate_SQL_DA_TSQL-10_to_25
+  
