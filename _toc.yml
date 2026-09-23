@@ -3,7 +3,7 @@
 
 format: jb-book
 root: notebooks/intro
-chapters:
-- file: notebooks/markdown
-- file: notebooks/notebooks
-- file: notebooks/markdown-notebooks
+parts:
+  - caption: Python
+    chapters:
+    - file: notebooks/python/Pyth-1
