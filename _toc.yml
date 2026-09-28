@@ -6,4 +6,6 @@ root: notebooks/intro
 parts:
   - caption: Python
     chapters:
-    - file: notebooks/python/Pyth-1
+    - file: notebooks/python/band5ds
+    - file: notebooks/python/band7ds
+    
