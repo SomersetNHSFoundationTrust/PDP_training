@@ -45,3 +45,7 @@ sphinx:
         jupyterhub_url: https://jupyterhub.somersetft.nhs.uk/
 
       announcement: ""
+
+parse:
+  myst_enable_extensions:
+    - html_admonition
