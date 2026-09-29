@@ -14,15 +14,6 @@ bibtex_bibfiles:
 repository:
   url: https://github.com/executablebooks/jupyter-book
 
-# html:
-#   use_repository_button: true
-#   extra_footer: '<div><span>&copy; Somerset NHS Foundation Trust 2026</span></div>'
-#   theme:
-#     options:
-#       logo:
-#         image_light: images/Default_Data_Services_Logo_Light_Backgrounds.png
-#         image_dark: images/Default_Data_Services_Logo_Dark_Backgrounds.png
-
 sphinx:
   config:
     html_show_copyright: false
@@ -31,7 +22,7 @@ sphinx:
       extra_footer: '<div><span>&copy; Somerset NHS Foundation Trust 2026</span></div>'
       search_bar_text: Search this book...
 
-      repository_url: https://github.com/executablebooks/jupyter-book
+      repository_url: https://github.com/SomersetNHSFoundationTrust/PDP_training
       repository_branch: master
 
       use_repository_button: true
@@ -51,5 +42,6 @@ sphinx:
         thebe: false
         colab_url: ""
         deepnote_url: ""
+        jupyterhub_url: https://jupyterhub.somersetft.nhs.uk/
 
       announcement: ""
