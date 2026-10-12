@@ -46,9 +46,9 @@ Navigate to the reporting server and locate the Power BI report in question. Sel
 
   Add the authentication type, user name and password provided by your line manager.
 
-  * Select Test connection -> Save
+  * Select Test connection -> Save <br>
 
-  If the **couldn't connect** error appears:<br>
+  If the couldn't connect error appears:<br>
 
   ![PBI_1_Couldnotconnect](../PBIImages/PBI_1_Couldnotconnect.png)
   
@@ -134,14 +134,13 @@ If the visuals are static, tables, require printing or a scheduled delivery is n
 
 Navigate to the reporting server and locate the Power BI report in question. Select the ellipsis to the right of the Power BI report.
 
-![PBI_1_TestConnection](./_static/PBI_1_TestConnection.png)
-
+![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
 * Select Manage -> Security
 
 Customize security.
 
-![PBI_6_Security](./_static/PBI_6_Security.png)
-  
+![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
+
 **Confirm**<br>
 *Item security is inherited from a parent item. Do you want to apply security settings for this item that are different from those of the parent item?*
 
@@ -151,19 +150,19 @@ Customize security.
 
 Select **Add** group or user to add permissions.<br>
 
+Grant the appropriate level of access for the group or user. For users that need to view the report only, select 'Browser'.
+
 Select the checkbox -> **Delete** to remove the group or user.
 
 **Checking permissions is particulary important when the report contains patient identifiable data (PID) and/or personally identifiable information (PII).**
 
+**Check with your line manager which AD groups should have access to your Power BI dashboard. Permission should be granted for individuals, or groups, that should have access, and removed for those that should not.**
+
+There are a number of admin AD groups that should have access to the dashboards regardless of whether they contain PID and/or PII.
+
 It is possible to inherit permissions from the folder above. 
 
-![PBI_6_InheritPermissions](./_static/PBI_6_InheritPermissions.png)
-
-The AD groups SOMERSETFT\U Access PBI ReportUsers, SOMERSETFT\G BI General Report Viewers, SOMERSETFT\U Access PBI Reports FTStaff and G - SFT ActiveUsers Rio3Party includes a list of a large number of staff so should be removed, if the dashboard contains PID and/or PII. Permission should then be granted for individuals,or groups, that should have access.
-
-**There are a number of admin AD groups that should have access to the dashboards regardless of whether they contain PID and/or PII.**
-
-Check with your line manager if you are unsure which groups should have access to the dashboard.
+![PBI_6_InheritPermissions](../PBIImages/PBI_6_InheritPermissions.png)
 
 ---
 
@@ -183,11 +182,71 @@ Locate the Power BI dashboard.
 
 To download a dashboard from the reporting server, select the ellipsis to the right of the Power BI report that you wish to download.
 
-![PBI_7_Download](./_static/PBI_7_Download.png)
+![PBI_7_Download](../PBIImages/PBI_7_Download.png)
 
 * Select Download -> Save as
 
 Choose the location of your team's shared folder.
+
+## Exercises
+
+Ask your line manager to upload some test dashboards in a development area before starting these exercises.
+
+### Exercise 1: Security Review
+
+Several users require access to a dashboard. Review the security permissions and add the relevant users.
+<br>
+
+````{dropdown} Solution
+    
+* Locate dashboard on the reporting server.<br>
+* Review current user permissions by selecting Manage -> Security.<br>
+* Consider whether the report should continue to have the same permissions as the parent folder.<br>
+* Email current users to ask if they still require access.<br>
+* Should the AD groups have access to the report?<br>
+* Remove users who no longer require access by selecting 'Customize security', select relevant users and delete.<br>
+* Grant access by 'Add group or user'. Consider whether the user already belongs in an AD group already assigned to that report.<br>
+* Check whether they should be added to that AD group. Ask your line manager who to contact, if unsure.<br>
+*  Add the user or group and assign the appropriate role. Check with your line manager, if you are unsure.
+
+````
+
+### Exercise 2: Create a scheduled refresh on a published report.
+
+A colleague has recently uploaded a Power BI dashboard and has asked you to create a scheduled refresh.
+<br>
+
+````{dropdown} Solution
+    
+* Navigate to the dashboard on the reporting server.<br>
+* Select the elipsis to the right of the report.<br>
+* Manage -> Scheduled refresh -> New scheduled refresh plan.<br>
+* Edit schedule and complete the schedule details. Apply.<br>
+
+````
+
+### Exercise 3: Download and upload a report
+
+A colleague has asked you to change the font of the chart titles in a report so they are consistent.
+<br>
+
+````{dropdown} Solution
+
+* Navigate to the dashboard on the reporting server.<br>
+* Select the elipsis to the right of the report.<br>
+* Download.<br>
+* Save to shared folder.<br>
+* Amend report.<br>
+* Navigate to the folder on the reporting server.<br>
+* Upload.<br>
+* Overwrite existing report.<br>
+* Double check the data sources, scheduled refresh and security.<br>
+
+````
+
+### Stretch Exercise: 
+
+Conduct a review of your team dashboards. Produce a summary outlining actions taken to review the connections, performance, refresh schedules and security. Record issues identified, and recommendations for future dashboard management. 
 
 ## Reflection
 
@@ -218,4 +277,5 @@ You should now be able to:
 * Manage and review Power BI security settings and user permissions.
 * Upload and download Power BI dashboards to and from the Power BI Service/server.
 * Apply best practices for maintaining and administering Power BI dashboards.
-  
+
+
