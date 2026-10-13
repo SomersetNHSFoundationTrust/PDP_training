@@ -4,8 +4,5 @@ parts:
   - caption: Python
     chapters:
     - file: notebooks/python/band5ds
-    - file: notebooks/python/band5ds-PYTH-4
-    - file: notebooks/python/band5ds-PYTH-5
-    - file: notebooks/python/band5ds-PYTH-6
     - file: notebooks/python/band7ds
     
