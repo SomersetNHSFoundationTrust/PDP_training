@@ -5,4 +5,5 @@ parts:
     chapters:
     - file: notebooks/python/band5ds
     - file: notebooks/python/band7ds
+    - file: notebooks/python/band7an
     
