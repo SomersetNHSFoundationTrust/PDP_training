@@ -32,85 +32,130 @@ By the end of this chapter, the learner should be able to:
 
 ### PBI-1 Connect to the data source and test a connection
 
+Connecting to a data source is the first step in building a Power BI report. It allows Power BI to retrieve data from external systems so that it can be analysed, transformed, and visualised.
+
 Connect Power BI to a data source and validate the connection to ensure data can be imported and refreshed successfully.
 
-Navigate to the reporting server and locate the Power BI report in question. Select the ellipsis to the right of the Power BI report.
+![PBI_1_TestConnection](../../images/PBIImages/PBI_1_TestConnection.png)
 
-![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
-
-* Select Manage -> Data sources
+1. Navigate to the reporting server and locate the Power BI report in question.
+2. Select the ellipsis to the right of the Power BI report.
+3. Select Manage -> Data sources.
 
 #### Credentials
 
-  ![PBI_1_Credentials](../PBIImages/PBI_1_Credentials.png)
+  ![PBI_1_Credentials](../../images/PBIImages/PBI_1_Credentials.png)
 
-  Add the authentication type, user name and password provided by your line manager.
+1. Add the authentication type, user name and password provided by your line manager.
+2. Select Test connection -> Save .<br>
 
-  * Select Test connection -> Save <br>
+If the couldn't **connect error** appears:<br>
 
-  If the couldn't connect error appears:<br>
-
-  ![PBI_1_Couldnotconnect](../PBIImages/PBI_1_Couldnotconnect.png)
+![PBI_1_Couldnotconnect](../../images/PBIImages/PBI_1_Couldnotconnect.png)
   
-* Check the data source is available.<br>
-  *Confirm the file, database,or server is accessible.*<br>
-  
-* Verify the credentials.<br>
-*In Power BI Desktop, File -> Options and settings -> Data source settings -> Edit Permissions.*<br>
-*  Confirm the server and database details.<br>
-*Verify the server name and database name.*
-
-*  Check the Power BI version.<br>
-*Ensure you are using the latest version of Power BI Desktop.*
-
-*  Check with the data source owner.<br>
-*Are permissions in place to access the source? Has the source been renamed or restricted?*
+1. Check the data source is available.<br>
+2. Confirm the file, database, or server is accessible.<br>  
+3. Verify the credentials.<br>
+4. In Power BI Desktop, File -> Options and settings -> Data source settings -> Edit Permissions.<br>
+5. Confirm the server and database details.<br>
+6. Verify the server name and database name.
+7. Check the Power BI version. Ensure you are using the latest version of Power BI Desktop.
+8. Check with the data source owner. Are permissions in place to access the source? Has the source been renamed or restricted?
 
 ---
 ### PBI_2 Ensure the correct version of Power BI is used
 
+Using the correct version of Power BI is important because different versions may have different features, security updates, and levels of compatibility with reports and data sources.
+
+* Access to the Latest Features<br>
+*Microsoft regularly releases new Power BI functionality, including new visualisations, enhanced DAX functions and better accessibility and usability features. Using an older version may mean these features are unavailable.*
+
+*  Report Compatibility<br>
+*Reports created in newer versions of Power BI Desktop may not work correctly in older versions. This can result in missing visualisations, unsupported features and errors.*
+
+*  Security and Stability<br>
+*Updates frequently include security patches, bug fixes and performance improvements.*
+
+*  Consistent User Experience
+  
 If Power BI **is not** installed:
 
-* Select windows start button.<br>
-Search Software Center.<br>
-Search Power BI to find most recent version of Power BI and install.
+1. Select windows start button.<br>
+2. Search Software Center.<br>
+3. Search Power BI to find most recent version of Power BI and install.
 
 If Power BI **is** installed:
 
-* Open Power BI Desktop<br>
-Select File -> About<br>
-Note the version number displayed.
-
-* Select windows start button.<br>
-    Search Power BI.<br>
-    Compare version with that on Software Centre and update if required.
+1. Open Power BI Desktop<br>
+2. Select File -> About<br>
+3. Note the version number displayed.
+4. Select windows start button.<br>
+5. Search Power BI.<br>
+6. Compare version with that on Software Centre and update if required.
 
 ---
 
 ### PBI_3 Explain and find the dashboard template designed for the team
 
-Templates can be found on the Data Reporting Portal. 
-* Select Tools & Applications -> Templates -> PowerBI
+Using team branding and templates in Power BI helps create reports that are consistent, professional, and easier for users to understand.
 
-Select the relevant template and download. Save to your team's shared folder. Confirm the destination with your line manager, if required.
+A Team Template:
+
+* Creates a Consistent Look and Feel<br>
+*When everyone uses the same templates, colours, fonts, logos, and layouts reports look professional.<br>
+Users can easily recognise reports produced by the team.<br>
+Navigation and interpretation become more intuitive.<br>*
+
+* Supports Organisational Branding<br>
+*Reinforces the team and organisation's identity by using approved colours and logos.*
+
+* Improves User Experience<br>
+*When reports follow a standard design, users know where to find information.<br>
+Similar reports are easier to compare.<br>
+Less time is spent learning how to use different reports.*
+
+* Makes Collaboration Easier<br>
+*When multiple analysts work on reports, the same standards are followed.<br>
+Development is more efficient.<br>
+Handover and maintenance become simpler.*
+
+Power BI templates can be found on the Data Reporting Portal. 
+
+1. Select Tools & Applications -> Templates -> PowerBI
+2. Select the relevant template and download.
+3. Save to your team's shared folder.
+4. Confirm the destination with your line manager, if required.
 
 ---
 
 ### PBI_4 Check and manage the schedule refresh process
 
-Navigate to the reporting server and locate the Power BI report in question. Select the ellipsis to the right of the Power BI report.
+Scheduled refresh ensures that Power BI reports and dashboards are updated with the latest data from their source systems. Regularly checking and managing this process is essential to maintain accurate, reliable, and timely reporting.
 
-![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
+Checking and managing scheduled refreshes in Power BI:
 
-* Select Manage -> Scheduled refresh
+* Ensures data is up to date<br>
+* Maintains report accuracy<br>
+* Identifies problems early e.g. changes to data sources, invalid credentials<br>
+* Supports business operations<br>
+* Improves user confidence<br>
+* Helps meet reporting requirements<br>
 
-  ![PBI_4_Refresh](../PBIImages/PBI_4_Refresh.png)
+1. Navigate to the reporting server and locate the Power BI report in question. 
+2. Select the ellipsis to the right of the Power BI report.
+
+![PBI_1_TestConnection](../../images/PBIImages/PBI_1_TestConnection.png)
+
+3. Select Manage -> Scheduled refresh.
+
+  ![PBI_4_Refresh](../../images/PBIImages/PBI_4_Refresh.png)
   
-  To **create**,
-  select New-> scheduled refresh plan.
+* To **create**<br>
+1. Select New-> scheduled refresh plan.
 
-  To **amend** an existing schedule, Edit->Edit schedule,
-  complete the relevant fields.
+* To **amend** an existing schedule<br> 
+1. Edit -> Edit schedule.
+2. Complete the relevant fields.
 
 ---
 
@@ -118,39 +163,51 @@ Navigate to the reporting server and locate the Power BI report in question. Sel
 
 A Power BI dashboard is a good choice when users need to explore, interact with and monitor data. For example:
 
-Operational performance monitoring.<br>
-KPIs.<br>
-Exploring trends.<br>
-SPC monitoring.<br>
-Interactive visuals.<br>
-Filtering, slicing and drilling down into data.<br>
-Real time/near real time metrics.<br>
+* Operational performance monitoring<br>
+* KPIs<br>
+* Exploring trends<br>
+* SPC monitoring<br>
+* Interactive visuals<br>
+* Filtering, slicing and drilling down into data<br>
+* Real time/near real time metrics<br>
 
-If the visuals are static, tables, require printing or a scheduled delivery is needed, SSRS/paginated reports may be a better solution.
+If the visuals are static, tables, require printing or a scheduled delivery is needed, excel or SSRS/paginated reports may be a better solution.
 
 ---
 
 ### PBI_6 Manage and review security/permissions
 
-Navigate to the reporting server and locate the Power BI report in question. Select the ellipsis to the right of the Power BI report.
+Managing and regularly reviewing security permissions ensures that users only have access to the data and reports they need to perform their role. This helps protect sensitive information, maintain compliance, and ensure data is used appropriately.
 
-![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
-* Select Manage -> Security
+* Protects sensitive/confidential information<br>
+* Supports data governance and compliance<br>
+* Reduces the risk of data breaches<br>
+* Ensures users see the correct data<br>
+* Maintains report integrity<br>
+* Supports staff changes<br>
 
-Customize security.
+1. Navigate to the reporting server and locate the Power BI report in question.
+2. Select the ellipsis to the right of the Power BI report.
 
-![PBI_1_TestConnection](../PBIImages/PBI_1_TestConnection.png)
+![PBI_1_TestConnection](../../images/PBIImages/PBI_1_TestConnection.png)
+
+3. Select Manage -> Security.
+4. Customize security.
+
+![PBI_1_TestConnection](../../images/PBIImages/PBI_1_TestConnection.png)
 
 **Confirm**<br>
-*Item security is inherited from a parent item. Do you want to apply security settings for this item that are different from those of the parent item?*
 
-* Select Ok if you wish to break the inherited permissions from the folder above. It may be that users that have access to the folder should not have access to an individual report.
+*Item security is inherited from a parent item. Do you wish to apply security settings for this item that are different from those of the parent item?*
 
-* Check that the groups, and/or users within the security list should have access to view the report.
+1. Select Ok if you wish to break the inherited permissions from the folder above. It may be that users that have access to the folder should not have access to an individual report.
+
+2. Check that the groups, and/or users within the security list should have access to view the report.
 
 Select **Add** group or user to add permissions.<br>
 
-Grant the appropriate level of access for the group or user. For users that need to view the report only, select 'Browser'.
+1. Grant the appropriate level of access for the group or user.
+2. For users that need to view the report only, select 'Browser'.
 
 Select the checkbox -> **Delete** to remove the group or user.
 
@@ -158,35 +215,45 @@ Select the checkbox -> **Delete** to remove the group or user.
 
 **Check with your line manager which AD groups should have access to your Power BI dashboard. Permission should be granted for individuals, or groups, that should have access, and removed for those that should not.**
 
-There are a number of admin AD groups that should have access to the dashboards regardless of whether they contain PID and/or PII.
+There are a number of admin AD groups that should have access to the dashboards regardless of whether they contain PID and/or PII. Check with your line manager if you are unsure of the AD group members.
 
 It is possible to inherit permissions from the folder above. 
 
-![PBI_6_InheritPermissions](../PBIImages/PBI_6_InheritPermissions.png)
+![PBI_6_InheritPermissions](../../images/PBIImages/PBI_6_InheritPermissions.png)
 
 ---
 
 ### PBI-7 Upload/download Power BI dashboard onto the Power BI server
 
+Uploading and downloading Power BI dashboards and reports helps ensure that reports can be shared, maintained, secured, and updated effectively across an organisation.
+
+Uploading reports:<br>
+Enables report sharing and collaboration<br>
+Supports schedules data refresh<br>
+Provides centralised access<br>
+Improves security and governance<br>
+Allows reports to be downloaded for development and backup<br>
+Facilitates version control and maintenance<br>
+
 **Upload**
 
-To upload a dashboard from your team's shared folder, open the reporting server.
+To upload a dashboard from your team's shared folder:
 
-* Select Upload
+1. Open the reporting server.
+2. Select Upload.
 
-![PBI_7_Upload](../PBIImages/PBI_7_Upload.png)
+![PBI_7_Upload](../../images/PBIImages/PBI_7_Upload.png)
 
-Locate the Power BI dashboard.
+3. Locate the Power BI dashboard.
 
 **Download**
 
 To download a dashboard from the reporting server, select the ellipsis to the right of the Power BI report that you wish to download.
 
-![PBI_7_Download](../PBIImages/PBI_7_Download.png)
+![PBI_7_Download](../../images/PBIImages/PBI_7_Download.png)
 
-* Select Download -> Save as
-
-Choose the location of your team's shared folder.
+1. Select Download -> Save as.
+2. Choose the location of your team's shared folder.
 
 ## Exercises
 
@@ -196,9 +263,7 @@ Ask your line manager to upload some test dashboards in a development area befor
 
 Several users require access to a dashboard. Review the security permissions and add the relevant users.
 <br>
-
-````{dropdown} Solution
-    
+````{dropdown} Solution    
 * Locate dashboard on the reporting server.<br>
 * Review current user permissions by selecting Manage -> Security.<br>
 * Consider whether the report should continue to have the same permissions as the parent folder.<br>
@@ -208,21 +273,17 @@ Several users require access to a dashboard. Review the security permissions and
 * Grant access by 'Add group or user'. Consider whether the user already belongs in an AD group already assigned to that report.<br>
 * Check whether they should be added to that AD group. Ask your line manager who to contact, if unsure.<br>
 *  Add the user or group and assign the appropriate role. Check with your line manager, if you are unsure.
-
 ````
 
-### Exercise 2: Create a scheduled refresh on a published report.
+### Exercise 2: Create a scheduled refresh on a published report
 
 A colleague has recently uploaded a Power BI dashboard and has asked you to create a scheduled refresh.
-<br>
 
-````{dropdown} Solution
-    
+````{dropdown} Solution   
 * Navigate to the dashboard on the reporting server.<br>
 * Select the elipsis to the right of the report.<br>
 * Manage -> Scheduled refresh -> New scheduled refresh plan.<br>
 * Edit schedule and complete the schedule details. Apply.<br>
-
 ````
 
 ### Exercise 3: Download and upload a report
@@ -231,7 +292,6 @@ A colleague has asked you to change the font of the chart titles in a report so 
 <br>
 
 ````{dropdown} Solution
-
 * Navigate to the dashboard on the reporting server.<br>
 * Select the elipsis to the right of the report.<br>
 * Download.<br>
@@ -241,10 +301,9 @@ A colleague has asked you to change the font of the chart titles in a report so 
 * Upload.<br>
 * Overwrite existing report.<br>
 * Double check the data sources, scheduled refresh and security.<br>
-
 ````
 
-### Stretch Exercise: 
+### Stretch Exercise
 
 Conduct a review of your team dashboards. Produce a summary outlining actions taken to review the connections, performance, refresh schedules and security. Record issues identified, and recommendations for future dashboard management. 
 
