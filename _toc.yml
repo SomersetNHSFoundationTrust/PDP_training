@@ -3,4 +3,10 @@
 
 format: jb-book
 root: notebooks/intro
+parts:
+  - caption: Power BI
+    chapters:
+    - file: notebooks/PBI/PowerBI_Band4
+    - file: notebooks/PBI/PowerBI_Band5
+
 
