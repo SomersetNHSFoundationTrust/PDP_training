@@ -8,5 +8,6 @@ parts:
     chapters:
     - file: notebooks/PBI/PowerBI_Band4
     - file: notebooks/PBI/PowerBI_Band5
+    - file: notebooks/PBI/PowerBI_Band6
 
 
