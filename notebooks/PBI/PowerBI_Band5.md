@@ -2,7 +2,9 @@
 
 ## Overview
 
-Power BI is Microsoft's business intelligence and data visualisation platform that helps organisations turn raw data into meaningful insights. It allows users to connect to data from multiple sources, analyse information, and create interactive reports and dashboards that support better decision-making.
+Power BI is a powerful business intelligence and data visualisation tool that enables users to connect to a wide range of data sources, transform and model data, and create interactive reports and dashboards. By combining data analysis with engaging visualisations, Power BI helps organisations gain insights, monitor performance, and support informed decision-making.
+
+This chapter introduces the key features and functionality required to build effective Power BI reports and dashboards. Learners will explore how to connect to common data sources, create visualisations, analyse data using filters and drill-down capabilities, and enhance reports with interactive elements. The module also covers data modelling fundamentals, report formatting, organisational branding, and the use of approved templates to ensure consistency and usability.
 
 ---
 
@@ -50,11 +52,9 @@ Power BI can connect to many sources, including:
 * CSV files<br>
 * SQL databases<br>
 
-**Connect to a Data Source**
+#### Connect to a SQL data source
 
 Open the template designed for your team in Power BI Desktop. 
-
-* Connect to a **SQL** Data Source.
 
 1. Select Get Data (from the Home ribbon) → SQL Server.<br>
 
@@ -65,7 +65,7 @@ Open the template designed for your team in Power BI Desktop.
 4. Paste SQL Statement.<br>
 5. Load or Transform Data, to clean the data in Power Query before loading.<br>
 
-* Connect to an **Excel** Data Source
+#### Connect to an excel data source
 
 1. Select Get Data (from the Home ribbon) → Excel workbook.<br>
 2. Navigate to, and select the excel workbook.<br>
@@ -85,7 +85,7 @@ Open the template designed for your team in Power BI Desktop.
 
 ![PBI_8_Reportview](../../images/PBIImages/PBI_8_Reportview.png)
 
-**Refresh the Data**<br>
+#### Refresh the data<br>
 
 Manual refresh:<br> 
 
@@ -115,7 +115,7 @@ Consistent formatting:<br>
 * Makes updates easier to maintain<br>
 * Supports accessibility
 
-**Create a table** <br>
+#### Create a table <br>
 
 A table displays detailed data in rows and columns.
 
@@ -137,7 +137,7 @@ Open the template designed for your team in Power BI Desktop.<br>
 * Colours<br>
 * Totals<br>
 
-**Create a Matrix**<br>
+#### Create a matrix<br>
 
 A matrix is similar to a table but allows data to be grouped and summarised.
 
@@ -152,7 +152,7 @@ Drag fields into:<br>
 * Values (e.g. Attendances)<br>
 * Expand and collapse levels to analyse data using the + icon
 
-**Create a Chart**<br>
+#### Create a chart<br>
 
 Charts help visualise trends, comparisons and patterns.
 
@@ -181,7 +181,7 @@ Drag fields into:<br>
 |Show proportions| Pie or Donut|
 |Compare categories over time|Stacked Column|
 
-**Create a Slicer**<br>
+#### Create a slicer<br>
 
 A slicer lets users interactively filter report data.
 
@@ -209,7 +209,7 @@ Slicer options:
 * Dropdown<br>
 * Between (for dates or numbers)
 
-2. In Selection, select single or multi-select and/or show "select all" options.
+2. In Selection, select single or multi-select and/or show 'select all' options.
 
 ---
 
@@ -231,13 +231,13 @@ Select the filter pane to show while editing.
 
 ![PBI_10_Filters2](../../images/PBIImages/PBI_10_Filters2.png)
 
-### Types of Filters:
+### Types of filters:
 
 There are different types of filters:
 
 ![PBI_10_Filters3](../../images/PBIImages/PBI_10_Filters3.png)
 
-**Visual-Level Filters**
+#### Visual-level filters
 
 Filters on this visual affect only a single visual.
 
@@ -246,14 +246,14 @@ Filters on this visual affect only a single visual.
 3. Drag a field into the Filters on this visual section.
 4. Select the values you want to display.
 
-**Page-Level Filters**
+#### Page-level filters
 
 Filters on this page affect all visuals on the current report page.
 
 1. Drag a field into Filters on this page.
 2. Choose the required values.
 
-**Report-Level Filters**
+#### Report-level filters
 
 Filters on all pages affect every page in the report.
 
@@ -267,7 +267,7 @@ Common Filter Options:
 * Top N filtering<br>
 * Relative date filtering
 
-### Drill Down
+### Drill down
 
 Drill down allows users to move from a high-level summary to more detailed data within a hierarchy, in the same visual. It helps users explore information interactively and identify trends, patterns, or issues without creating multiple reports.
 
@@ -275,7 +275,7 @@ For example, Year -> Quarter -> Month.
 
 A hierarchy organises related fields into levels. When a hierarchy is used in a visual, Power BI enables drill down and drill up functionality.
 
-**Create a hierarchy manually**
+#### Create a hierarchy manually
 
 1. Navigate to the Data pane.
 
@@ -290,7 +290,7 @@ For example, ICB -> PCN -> GP Practice.
 
 Create the hierarchy manually and then use it in maps, tables, matrices, or charts to enable drill down and drill up.
 
-**Use Power BI's automatic Date Hierarchy**
+#### Use Power BI's automatic date hierarchy
 
 When you add a date field to a visual, Power BI often creates a date hierarchy.
 
@@ -298,7 +298,7 @@ When you add a date field to a visual, Power BI often creates a date hierarchy.
 
 You can use this immediately for drill-up and drill-down without creating anything manually.
 
-**Creating Drill Down**
+#### Creating drill down
 
 1. Insert a visual (for example, a bar chart, column chart, or matrix)..<br>
 2. Create a hierarchy by adding multiple related fields (see above) to the same hierarchy.<br>
@@ -306,7 +306,7 @@ You can use this immediately for drill-up and drill-down without creating anythi
 4. Add the hierarchy to the visual's Axis, Rows, or Columns area.<br>
 5. Use the drill controls in the visual header to drill up, drill down, or expand through the levels of the hierarchy.
    
-**Using Drill Down**
+#### Using drill down
 
 ![PBI_10_Drill](../../images/PBIImages/PBI_10_Drill.png)
 
@@ -345,7 +345,7 @@ Expand all down one level would show<br>
 
 If selected again it would drill down to the month.
 
-**Using Drill Up**
+#### Using drill up
 
 Drill up returns to a higher level.
 
@@ -375,7 +375,7 @@ Buttons, text boxes, shapes, and images can improve the appearance, usability, a
 
 ![PBI_11_TextBox](../../images/PBIImages/PBI_11_TextBox.png)
 
-**Text Boxes**
+#### Text boxes
 
 Text boxes are used to provide titles, instructions, and explanations.
 
@@ -388,7 +388,7 @@ Format the text using:
 * Alignment
 * Background
 
-**Shapes**
+#### Shapes
 
 ![PBI_11_Shapes](../../images/PBIImages/PBI_11_Shapes.png)
 
@@ -410,7 +410,7 @@ Common Uses:<br>
 * Design custom navigation areas<br>
 * Coloured rectangles as backgrounds for KPI cards
   
-**Images**
+#### Images
 
 Images can add branding and visual appeal.
 
@@ -424,7 +424,7 @@ Common Uses:<br>
 * Team logos<br>
 * Icons
 
-**Buttons**
+#### Buttons
 
 Buttons allow users to navigate reports and perform actions.
 
@@ -454,8 +454,9 @@ Common Uses:
 
 ---
 
-### PBI_12 Understand Basic Data Types and Relationships
+### PBI-12 Understand Basic Data Types and Relationships
 
+#### Data types
 Data types define the kind of information stored in a column. Using the correct data type helps Power BI sort, calculate, and display data correctly.
 
 Understanding basic data types and relationships is important to:<br>
@@ -475,6 +476,8 @@ Common data types include:
 |Date/Time|Appointment / attendance times|
 |True/False|Yes/No|
 |Currency|Monetary amounts|
+
+#### Relationships
 
 Relationships connect tables using a common field, allowing data from different sources to be analysed together. 
 
@@ -511,7 +514,7 @@ Common Relationship Types:
 |Many-to-Many (:)|Multiple records in both tables can match.Used when both tables contain repeated values.|
 ---
 
-### PBI_13 Apply simple formatting and themes
+### PBI-13 Apply simple formatting and themes
 
 Formatting and themes play a key role in making Power BI reports professional, consistent, and easy to understand. They help users focus on the data and insights rather than being distracted by inconsistent colours, fonts, or layouts.
 
@@ -524,7 +527,7 @@ Formatting and themes:
 * Highlights important information<br>
 * Improves user experience
 
-**Simple Formatting**
+#### Simple formatting
 
 Formatting allows you to customise how report elements look, making information easier to understand and more visually appealing.
 
@@ -541,25 +544,25 @@ Common formatting options include:
 
 Examples:
 
-* Tables and Matrices
+####  Tables and matrices
 
 Change column header colours.<br>
 Format values as currency or percentages.<br>
 Adjust text size for readability.<br>
 
-* Charts
+#### Charts
 
 Add chart titles.<br>
 Change data colours.<br>
 Display data labels.<br>
 Edit axis titles and legends.
 
-* Cards
+#### Cards
 
 Increase the size of key figures.<br>
 Apply colours to highlight important metrics.<br>
 
-**Themes**
+#### Themes
 
 A theme is a collection of colours and formatting settings that can be applied across an entire report to create a consistent design.
 
@@ -586,7 +589,7 @@ To apply a theme:
 
 ---
 
-### PBI_14 Create dashboards using the template designed for the team
+### PBI-14 Create dashboards using the template designed for the team
 
 Team template benefits:
 
@@ -601,7 +604,7 @@ Team template benefits:
 * Pre-built page layouts saves time<br>
 * Handover and maintenance become simpler
 
-Templates can be found on the Data Reporting Portal -> Tools & Applications - > Templates -> PowerBI
+Templates can be found on the Data Reporting Portal -> Tools & Resources - > Templates -> PowerBI
 
 1. Select the relevant template and download.<br> 
 2. Save to your team's shared folder. Check the destination with your line manager, if required.<br>
@@ -611,7 +614,7 @@ Templates can be found on the Data Reporting Portal -> Tools & Applications - > 
 * Filters should appear horizontally under the report title.<br> 
 * The change log should be hidden.<br> 
 * The report information should be complete.<br>
-* Further notes can be found in the Best Practice Guidance [https://somerset-nhs-ft-data-engineering.github.io/Best-Practice-Guidance/content/Home.html]
+* Please refer to the Visual Vocabulary chapter in the Best Practice Guidance [https://somerset-nhs-ft-data-engineering.github.io/Best-Practice-Guidance/content/Home.html]
 
 ---
 
@@ -694,14 +697,12 @@ This chapter covered the key skills required to create effective reports and das
 
 You should now be able to:
 
-* Connect Power BI to common data sources, including Excel workbooks and SQL databases.
-* Create and use basic visualisations such as tables, matrices, charts, and slicers to analyse and present data effectively.
-* Apply filters and drill-down functionality to explore data at different levels of detail.
-* Enhance reports with interactive and visual elements, including buttons, text boxes, shapes, and images.
-* Understand and use basic data types and relationships within the Power BI data model.
-* Format reports using visual formatting options and organisational themes to improve consistency and usability.
-* Create and customise dashboards using the team's approved Power BI dashboard template.
-* Build clear, engaging, and interactive reports and dashboards that meet business reporting requirements.
-
-
+* Connect Power BI to common data sources and prepare data for reporting.
+* Create effective visualisations and dashboards to analyse, present, and communicate information.
+* Use filters, slicers, and drill-down functionality to explore data at different levels of detail.
+* Enhance reports with interactive and visual elements to improve the user experience.
+* Understand the fundamentals of data modelling, including data types and relationships.
+* Apply consistent formatting, themes, and templates to create professional reports.
+* Build and customise dashboards using approved team standards and templates.
+* Develop engaging, interactive, and business-focused Power BI reports and dashboards.
 
