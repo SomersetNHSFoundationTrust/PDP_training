@@ -1,6 +1,12 @@
 format: jb-book
 root: notebooks/intro
 parts:
+  - caption: Statistics
+    chapters:
+    - file: notebooks/statistics/notebooks/Band4
+    - file: notebooks/statistics/notebooks/Band5
+    - file: notebooks/statistics/notebooks/Band6
+    - file: notebooks/statistics/notebooks/Band7
   - caption: Python
     chapters:
     - file: notebooks/python/band5ds
