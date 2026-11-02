@@ -1,6 +1,11 @@
 format: jb-book
 root: notebooks/intro
 parts:
+  - caption: Power BI
+    chapters:
+    - file: notebooks/PBI/PowerBI_Band4
+    - file: notebooks/PBI/PowerBI_Band5
+    - file: notebooks/PBI/PowerBI_Band6
   - caption: Statistics
     chapters:
     - file: notebooks/statistics/notebooks/Band4
@@ -13,4 +18,4 @@ parts:
     - file: notebooks/python/band6ds
     - file: notebooks/python/band7ds
     - file: notebooks/python/band7an
-    
+
