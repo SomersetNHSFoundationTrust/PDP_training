@@ -7,5 +7,6 @@ parts:
   - caption: SQL
     chapters:
     - file: notebooks/SQL/Introduction_to_SQL_DA_TSQL-1_to_9
+    - file: notebooks/SQL/TSQL_Training_Band_5
     - file: notebooks/SQL/Intermediate_SQL_DA_TSQL-10_to_25
   
