@@ -1,6 +1,13 @@
 title: PDP Training Document
 author: Data Services
 
+only_build_toc_files: true
+
+exclude_patterns:
+  - .github/**
+  - "**/.ipynb_checkpoints"
+  - "**/.DS_Store"
+
 execute:
   execute_notebooks: off
 
