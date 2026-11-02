@@ -1,6 +1,10 @@
-# Table of contents
-# Learn more at https://jupyterbook.org/customize/toc.html
-
 format: jb-book
 root: notebooks/intro
-
+parts:
+  - caption: Python
+    chapters:
+    - file: notebooks/python/band5ds
+    - file: notebooks/python/band6ds
+    - file: notebooks/python/band7ds
+    - file: notebooks/python/band7an
+    

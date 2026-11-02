@@ -1,0 +1,26 @@
+[
+    {
+        "PatientID":1001,
+        "Age":72,
+        "Gender":"M",
+        "AdmissionType":"Emergency",
+        "LengthOfStay":5,
+        "DischargeStatus":"Discharged"
+    },
+    {
+        "PatientID":1002,
+        "Age":65,
+        "Gender":"F",
+        "AdmissionType":"Elective",
+        "LengthOfStay":2,
+        "DischargeStatus":"Discharged"
+    },
+    {
+        "PatientID":1005,
+        "Age":68,
+        "Gender":"M",
+        "AdmissionType":"Emergency",
+        "LengthOfStay":8,
+        "DischargeStatus":"Transferred"
+    }
+]
