@@ -1,3 +1,12 @@
 .ipynb_checkpoints
 .idea
 _build/
+__pycache__/
+*.pyc
+
+# Local statistics development files
+notebooks/statistics/scripts/data.py
+notebooks/statistics/scripts/nhs_admissions_generator.py
+notebooks/statistics/notebooks/old_hat/
+notebooks/statistics/notebooks/old_notebooks/
+notebooks/statistics/notebooks/utils/Band7.ipynb

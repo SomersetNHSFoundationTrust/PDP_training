@@ -15,6 +15,8 @@ repository:
   url: https://github.com/executablebooks/jupyter-book
 
 sphinx:
+  extra_extensions: 
+    - sphinxcontrib.mermaid
   config:
     html_show_copyright: false
     html_extra_path: [ '_static' ]
@@ -45,3 +47,7 @@ sphinx:
         jupyterhub_url: https://jupyterhub.somersetft.nhs.uk/
 
       announcement: ""
+
+parse:
+  myst_enable_extensions:
+    - html_admonition

@@ -1,6 +1,3 @@
-# Table of contents
-# Learn more at https://jupyterbook.org/customize/toc.html
-
 format: jb-book
 root: notebooks/intro
 parts:
@@ -9,5 +6,16 @@ parts:
     - file: notebooks/PBI/PowerBI_Band4
     - file: notebooks/PBI/PowerBI_Band5
     - file: notebooks/PBI/PowerBI_Band6
-
+  - caption: Statistics
+    chapters:
+    - file: notebooks/statistics/notebooks/Band4
+    - file: notebooks/statistics/notebooks/Band5
+    - file: notebooks/statistics/notebooks/Band6
+    - file: notebooks/statistics/notebooks/Band7
+  - caption: Python
+    chapters:
+    - file: notebooks/python/band5ds
+    - file: notebooks/python/band6ds
+    - file: notebooks/python/band7ds
+    - file: notebooks/python/band7an
 
