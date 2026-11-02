@@ -1,5 +1,12 @@
 title: PDP Training Document
-author: Data Services
+author: Somerset Decision Support Unit
+
+only_build_toc_files: true
+
+exclude_patterns:
+  - .github/**
+  - "**/.ipynb_checkpoints"
+  - "**/.DS_Store"
 
 execute:
   execute_notebooks: off
@@ -20,6 +27,7 @@ sphinx:
   config:
     html_show_copyright: false
     html_extra_path: [ '_static' ]
+    html_favicon: images/favicon.ico
     html_theme_options:
       extra_footer: '<div><span>&copy; Somerset NHS Foundation Trust 2026</span></div>'
       search_bar_text: Search this book...
@@ -34,8 +42,8 @@ sphinx:
       home_page_in_toc: true
 
       logo:
-        image_light: images/Default_Data_Services_Logo_Light_Backgrounds.png
-        image_dark: images/Default_Data_Services_Logo_Dark_Backgrounds.png
+        image_light: images/SDSU.png
+        image_dark: images/SDSU.png
 
       launch_buttons:
         notebook_interface: classic
