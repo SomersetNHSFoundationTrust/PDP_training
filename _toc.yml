@@ -7,4 +7,10 @@ parts:
     - file: notebooks/statistics/notebooks/Band5
     - file: notebooks/statistics/notebooks/Band6
     - file: notebooks/statistics/notebooks/Band7
-
+  - caption: Python
+    chapters:
+    - file: notebooks/python/band5ds
+    - file: notebooks/python/band6ds
+    - file: notebooks/python/band7ds
+    - file: notebooks/python/band7an
+    
