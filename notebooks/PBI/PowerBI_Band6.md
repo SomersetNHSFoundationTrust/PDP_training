@@ -31,7 +31,7 @@ By the end of this chapter, the learner should be able to:
 
 ## Main Content
 
-# PBI-15 Advise if Power BI is most appropriate tool to use.
+### PBI-15 Advise if Power BI is most appropriate tool to use.
 As covered in a previous section (PBI-5 Describe when a Power BI dashboard is appropriate to use), Power BI dashboards are a good choice when users need to explore, interact with and monitor data.
 
 Examples of considerations to make when advising whether Power BI is the most suitable tool for the reporting requirement are:
@@ -53,7 +53,7 @@ Examples of considerations to make when advising whether Power BI is the most su
   It may be that the information can be easily outputted as slides/pdf.
 ---
 
-# PBI-16 Create measures and calculated columns using DAX i.e. Sum, Calculate. 
+### PBI-16 Create measures and calculated columns using DAX i.e. Sum, Calculate. 
 
 A calculated column is calculated row by row and creates a new column which is also visible in the table view of your data in PBI desktop.
 
@@ -77,7 +77,7 @@ This example will create a new column in the dataset, where the column value wil
 This example will create a new measure in the dataset where the data will be aggregated by 'count' on the condition that the text string in [Activity_volume] column in Table 1 = ">10". When used in a visualisation, this measure will count the number of records where the column value = ">10". 
 ---
 
-# PBI-17 Create groups and hierarchies.  
+### PBI-17 Create groups and hierarchies.  
 
 Groups can be created to combine data items within a chosen field. 
 
@@ -108,7 +108,7 @@ A hierarchy is a way of organising fields in a structure often ranging from a br
 
 ---
 
-# PBI-18 Implement row level security. 
+### PBI-18 Implement row level security. 
 Row level security restricts data access for specific users at the row level by using DAX filter expressions within roles. This means the user of the report can only access the data that has been filtered for them to view. This could be to restrict information access or to make it easier to navigate the report, for example a service manager may only want to see the activity relating to their department. 
 
 1. Navigate to 'Modelling' in the ribbon at the top of the screen, then select 'Manage Roles'.
@@ -130,7 +130,7 @@ Row level security restricts data access for specific users at the row level by 
 16. The permissions are now set.
 ---
 
-# PBI-19 Use bookmarks and drill-through. 
+### PBI-19 Use bookmarks and drill-through. 
 
 #### Bookmarks
 A bookmark presents the report as a snapshot made at a point in time. This could be a snapshot with certain filters applied, allowing the users to navigate to this state in a single click. It could also include display properties, such as which charts to show/hide or put a spotlight on.
@@ -180,7 +180,7 @@ Drill through from a button:
 
 ---
 
-# PBI-20 Create KPI indicators. 
+### PBI-20 Create KPI indicators. 
 KPI's can be used to show progress toward a goal or target that is being measured.
 
 1. In the visualizations pane, select the KPI visual.<br>
