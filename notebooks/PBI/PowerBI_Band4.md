@@ -297,7 +297,7 @@ Several users require access to a dashboard. Review the security permissions and
 <br>
 ````{dropdown} Solution    
 * Locate dashboard on the reporting server.<br>
-* RReview current user permissions by selecting the ellipsis to the right of the report, then select Manage -> Security.<br>
+* Review current user permissions by selecting the ellipsis to the right of the report, then select Manage -> Security.<br>
 * Consider whether the report should continue to have the same permissions as the parent folder.<br>
 * Email current users to ask if they still require access.<br>
 * Should the AD groups have access to the report?<br>
