@@ -297,7 +297,7 @@ Several users require access to a dashboard. Review the security permissions and
 <br>
 ````{dropdown} Solution    
 * Locate dashboard on the reporting server.<br>
-* Review current user permissions by selecting Manage -> Security.<br>
+* Review current user permissions by selecting the ellipsis to the right of the report, then select Manage -> Security.<br>
 * Consider whether the report should continue to have the same permissions as the parent folder.<br>
 * Email current users to ask if they still require access.<br>
 * Should the AD groups have access to the report?<br>
@@ -325,7 +325,7 @@ A colleague has asked you to change the font of the chart titles in a report so 
 
 ````{dropdown} Solution
 * Navigate to the dashboard on the reporting server.<br>
-* Select the elipsis to the right of the report.<br>
+* Select the ellipsis to the right of the report.<br>
 * Download.<br>
 * Save to shared folder.<br>
 * Amend report.<br>
