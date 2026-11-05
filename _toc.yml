@@ -1,6 +1,11 @@
 format: jb-book
 root: notebooks/intro
 parts:
+  - caption: SQL
+    chapters:
+    - file: notebooks/SQL/TSQL_Training_Band_4
+    - file: notebooks/SQL/TSQL_Training_Band_5
+    - file: notebooks/SQL/TSQL_Training_Band_6
   - caption: Power BI
     chapters:
     - file: notebooks/PBI/PowerBI_Band4
