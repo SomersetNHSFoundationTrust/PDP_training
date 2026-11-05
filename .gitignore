@@ -1,27 +1,13 @@
 .ipynb_checkpoints
 .idea
 _build/
-TEST Dataset.xlsx
-DRAFT_NOTES_TSQL-10_to_25.ipynb
-Intermediate_SQL_DA_TSQL-10_to_25.ipynb
-Introduction_to_SQL_DA_TSQL-1_to_9.ipynb
 training.db
-_config.yml
-_toc.yml
-Workbook_Merge.ipynb
-notebooks/SQL/TSQL-10_Offsets & Fetch.ipynb
-notebooks/SQL/TSQL-11_Views.ipynb
-notebooks/SQL/TSQL-12_Joins.ipynb
-notebooks/SQL/TSQL-13_Stored Procedures.ipynb
-notebooks/SQL/TSQL-14_Logical Statements.ipynb
-notebooks/SQL/TSQL-15_Having Clause.ipynb
-notebooks/SQL/TSQL-16_Date and Time.ipynb
-notebooks/SQL/TSQL-17_Mathematical Functions.ipynb
-notebooks/SQL/TSQL-18_String Functions.ipynb
-notebooks/SQL/TSQL-19_Sub Queries.ipynb
-notebooks/SQL/TSQL-20_Temporary Tables.ipynb
-notebooks/SQL/TSQL-21_Common Table Expressions.ipynb
-notebooks/SQL/TSQL-22_Temp Table & CTE Differences.ipynb
-notebooks/SQL/TSQL-23_Order of Execution.ipynb
-notebooks/SQL/TSQL-24_Locking.ipynb
-notebooks/SQL/TSQL-25_Tables.ipynb
+__pycache__/
+*.pyc
+
+# Local statistics development files
+notebooks/statistics/scripts/data.py
+notebooks/statistics/scripts/nhs_admissions_generator.py
+notebooks/statistics/notebooks/old_hat/
+notebooks/statistics/notebooks/old_notebooks/
+notebooks/statistics/notebooks/utils/Band7.ipynb
