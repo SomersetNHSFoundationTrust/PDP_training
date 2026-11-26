@@ -59,7 +59,7 @@ You are encouraged to:
 
 ## Download the Full Learning Programme
 
-Many chapters within this Learning Programme contain executable Jupyter notebooks. If you wish to run these notebooks yourself, you can download the complete set of learning materials and upload them into your JupyterHub workspace.
+If you wish to download these notebooks yourself, you can download the complete set of learning materials and upload them into your JupyterHub workspace.
 
 [Download the Full Learning Programme](https://github.com/SomersetNHSFoundationTrust/PDP_training/archive/refs/heads/master.zip)
 
