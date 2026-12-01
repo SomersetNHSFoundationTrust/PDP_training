@@ -57,6 +57,36 @@ You are encouraged to:
 
 ---
 
+## Download the Full Learning Programme
+
+If you wish to download these notebooks yourself, you can download the complete set of learning materials and upload them into your JupyterHub workspace.
+
+[Download the Full Learning Programme](https://github.com/SomersetNHSFoundationTrust/PDP_training/archive/refs/heads/master.zip)
+
+Alternatively, users familiar with Git can clone the repository directly:
+
+git clone https://github.com/SomersetNHSFoundationTrust/PDP_training.git
+
+### Loading the Learning Programme into JupyterHub
+
+1. Download the ZIP file using the button above.
+2. Log in to your JupyterHub environment.
+3. Navigate to your home workspace.
+4. Select **Upload** and upload the downloaded ZIP file.
+5. Open a terminal within JupyterHub.
+6. Extract the contents by running:
+   
+unzip master.zip
+
+7. Open the extracted PDP_training-master folder.
+8. Navigate to the notebook you wish to use and begin working through the exercises.
+
+If Git is available within your JupyterHub environment, you can alternatively clone the repository directly from a terminal using the command shown above.
+
+The repository contains all notebooks, examples, exercises, images, and supporting materials used throughout this Learning Programme.
+
+---
+
 ## PDP Structure
 
 The programme is organised around a number of competency areas.
